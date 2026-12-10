@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2049-eliminate-maximum-number-of-monsters](https://github.com/gaurav7906/leetcode-solutions/tree/master/2049-eliminate-maximum-number-of-monsters) |
 | [2256-minimum-average-difference](https://github.com/gaurav7906/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/gaurav7906/leetcode-solutions/tree/master/2265-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav7906/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/gaurav7906/leetcode-solutions/tree/master/2308-divide-array-into-equal-pairs) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/gaurav7906/leetcode-solutions/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2551-apply-operations-to-an-array](https://github.com/gaurav7906/leetcode-solutions/tree/master/2551-apply-operations-to-an-array) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1039-find-the-town-judge](https://github.com/gaurav7906/leetcode-solutions/tree/master/1039-find-the-town-judge) |
 | [1202-smallest-string-with-swaps](https://github.com/gaurav7906/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/gaurav7906/leetcode-solutions/tree/master/1460-number-of-substrings-containing-all-three-characters) |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav7906/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/gaurav7906/leetcode-solutions/tree/master/2308-divide-array-into-equal-pairs) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/gaurav7906/leetcode-solutions/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/gaurav7906/leetcode-solutions/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
@@ -431,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-validate-stack-sequences](https://github.com/gaurav7906/leetcode-solutions/tree/master/0983-validate-stack-sequences) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/gaurav7906/leetcode-solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/gaurav7906/leetcode-solutions/tree/master/2265-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav7906/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/gaurav7906/leetcode-solutions/tree/master/2551-apply-operations-to-an-array) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/gaurav7906/leetcode-solutions/tree/master/3332-minimum-operations-to-exceed-threshold-value-ii) |
 | [3360-stone-removal-game](https://github.com/gaurav7906/leetcode-solutions/tree/master/3360-stone-removal-game) |
