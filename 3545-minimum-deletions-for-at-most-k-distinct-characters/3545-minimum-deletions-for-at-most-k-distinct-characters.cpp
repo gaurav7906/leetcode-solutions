@@ -7,11 +7,7 @@ public:
             mp[s[i]]++;
         }
 
-        priority_queue<
-            pair<int, char>,
-            vector<pair<int, char>>,
-            greater<pair<int, char>>
-        > pq;
+        priority_queue<pair<int, char>,vector<pair<int, char>>,greater<pair<int, char>>> pq;
 
         for(auto &it : mp) {
             pq.push({it.second, it.first});
